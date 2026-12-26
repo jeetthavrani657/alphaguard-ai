@@ -69,3 +69,10 @@ run_date,profile_id,data_through,status,n_trading_days,return_pct,benchmark_retu
 2026-12-08,trend_risk_managed,2026-12-08,RUNNING,33,-2.11,13.434,-2.49,100.0
 2026-12-08,momentum_top2,2026-12-08,RUNNING,33,-8.04,13.434,-10.984,100.0
 2026-12-08,momentum_top3_risk_managed,2026-12-08,RUNNING,33,-2.867,13.434,-4.294,61.54
+2026-12-26,conservative,2026-12-24,RUNNING,43,1.467,10.463,-1.821,80.75
+2026-12-26,moderate,2026-12-24,RUNNING,43,-0.59,10.463,-2.845,100.0
+2026-12-26,aggressive,2026-12-24,RUNNING,43,-1.629,10.463,-4.056,100.0
+2026-12-26,trend_equal_weight,2026-12-24,RUNNING,43,-8.85,10.463,-8.92,66.16
+2026-12-26,trend_risk_managed,2026-12-24,RUNNING,43,-3.465,10.463,-3.465,100.0
+2026-12-26,momentum_top2,2026-12-24,RUNNING,43,-11.524,10.463,-11.524,100.0
+2026-12-26,momentum_top3_risk_managed,2026-12-24,RUNNING,43,-4.791,10.463,-5.23,60.67
